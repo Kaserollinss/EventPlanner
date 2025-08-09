@@ -1,0 +1,38 @@
+[
+  {
+    "$type": "room",
+    "Capacity": 200,
+    "Id": "e6f5c4b3-a291-4f8b-b8e0-3d2c1b0a9f8e",
+    "Name": "Main Auditorium"
+  },
+  {
+    "$type": "projector",
+    "Resolution": "4K",
+    "Id": "f7e6d5c4-b3a2-4a9c-c9f1-4e3d2c1b0a9f",
+    "Name": "Auditorium Projector A"
+  },
+  {
+    "$type": "room",
+    "Capacity": 25,
+    "Id": "a8b9c0d1-e2f3-4a4b-b5c6-5f6e7d8c9b0a",
+    "Name": "Breakout Room 1"
+  },
+  {
+    "$type": "room",
+    "Capacity": 150,
+    "Id": "b9c0d1e2-f3a4-4b5c-c6d7-6e7d8c9b0a1b",
+    "Name": "Rooftop Terrace"
+  },
+  {
+    "$type": "projector",
+    "Resolution": "1080p",
+    "Id": "c0d1e2f3-a4b5-4c6d-d7e8-7d8c9b0a1b2c",
+    "Name": "Portable Projector B"
+  },
+  {
+    "$type": "projector",
+    "Resolution": "4k",
+    "Id": "fc5e81ae-f91f-4e14-a470-21a1aed94ab8",
+    "Name": "4k UltraHd Projector"
+  }
+]
